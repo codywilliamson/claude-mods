@@ -1,14 +1,14 @@
-// ember palette, used by every hud element
+// after hours palette, used by every hud element (matches the after-hours theme mod)
 export const THEME = {
-  bg: '#16110e',
-  panel: '#211915',
-  border: '#3a2c24',
-  text: '#f2e8e0',
-  muted: '#8a7a70',
-  accent: '#ff7a3d',
-  ok: '#7bd88f',
-  warn: '#ffcc66',
-  hot: '#ff5c5c',
+  bg: '#111418',
+  panel: '#1a1f26',
+  border: '#2a313b',
+  text: '#e7e4de',
+  muted: '#9ca6b3',
+  accent: '#b99a68',
+  ok: '#94ac83',
+  warn: '#d6a95e',
+  hot: '#c0776a',
 } as const
 
 const WARN_AT = 60
